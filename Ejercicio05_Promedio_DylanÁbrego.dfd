@@ -1,0 +1,55 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+6
+3
+2
+n1
+1
+0
+2
+n2
+1
+0
+2
+n3
+1
+0
+4
+1
+27
+'Ingrese el primer número '
+5
+1
+2
+n1
+4
+1
+28
+'Ingrese el segundo número '
+5
+1
+2
+n2
+4
+1
+27
+'Ingrese el tercer número '
+5
+1
+2
+n3
+6
+1
+4
+prom
+14
+(n1+n2+n3) / 3
+4
+1
+23
+'El promedio es: ',prom
+1

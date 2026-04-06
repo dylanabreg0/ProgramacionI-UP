@@ -1,0 +1,69 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+6
+2
+4
+num1
+1
+0
+4
+num2
+1
+0
+4
+1
+27
+'Ingrese el primer número '
+5
+1
+4
+num1
+4
+1
+28
+'Ingrese el segundo número '
+5
+1
+4
+num2
+6
+3
+4
+suma
+11
+num1 + num2
+5
+resta
+11
+num1 - num2
+5
+multi
+11
+num1 * num2
+6
+1
+4
+divi
+11
+num1 / num2
+4
+1
+35
+'El resultado de la suma es: ',suma
+4
+1
+37
+'El resultado de la resta es: ',resta
+4
+1
+47
+'El resultado de la multipllicación es: ',multi
+4
+1
+39
+'El resultado de la división es: ',divi
+1

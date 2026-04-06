@@ -1,0 +1,77 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+6
+3
+4
+inv1
+1
+0
+4
+inv2
+1
+0
+4
+inv3
+1
+0
+4
+1
+31
+'Ingrese la primera inversión '
+5
+1
+4
+inv1
+4
+1
+31
+'Ingrese la segunda inversión '
+5
+1
+4
+inv2
+4
+1
+31
+'Ingrese la tercera inversión '
+5
+1
+4
+inv3
+6
+3
+3
+tot
+14
+inv1+inv2+inv3
+4
+por1
+18
+(inv1 / tot) * 100
+4
+por2
+18
+(inv2 / tot) * 100
+6
+1
+4
+por3
+18
+(inv3 / tot) * 100
+4
+1
+45
+'El porcentaje del primer inversor es: ',por1
+4
+1
+46
+'El porcentaje del segundo inversor es: ',por2
+4
+1
+45
+'El porcentaje del tercer inversor es: ',por3
+1

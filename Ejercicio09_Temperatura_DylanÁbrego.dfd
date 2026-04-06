@@ -1,0 +1,31 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+6
+1
+3
+far
+1
+0
+4
+1
+38
+'Ingrese su temperatura en Farenheit '
+5
+1
+3
+far
+6
+1
+3
+cel
+16
+(far - 32) * 5/9
+4
+1
+36
+'La temperatura en Celsius es: ',cel
+1

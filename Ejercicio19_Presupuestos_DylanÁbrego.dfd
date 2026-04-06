@@ -1,0 +1,47 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+6
+1
+3
+pre
+1
+0
+4
+1
+38
+'Ingrese el presupuesto hospitalario '
+5
+1
+3
+pre
+6
+3
+4
+por1
+16
+(pre * 40) / 100
+4
+por2
+16
+(pre * 30) / 100
+4
+por3
+16
+(pre * 30) / 100
+4
+1
+41
+'El presupuesto de ginecología es: ',por1
+4
+1
+43
+'El presupuesto de traumatología es: ',por2
+4
+1
+39
+'El presupuesto de pediatría es: ',por3
+1

@@ -1,0 +1,43 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+6
+2
+3
+hor
+1
+0
+3
+pag
+1
+0
+4
+1
+32
+'Ingrese las horas que trabaja '
+5
+1
+3
+hor
+4
+1
+27
+'Ingrese el pago por hora '
+5
+1
+3
+pag
+6
+1
+3
+sue
+9
+hor * pag
+4
+1
+28
+'Su sueldo semanal es: ',sue
+1

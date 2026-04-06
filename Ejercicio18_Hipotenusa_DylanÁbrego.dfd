@@ -1,0 +1,47 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+6
+2
+1
+a
+1
+0
+1
+b
+1
+0
+4
+1
+20
+'Ingrese el lado a '
+5
+1
+1
+a
+4
+1
+21
+'Ingrese  el lado b '
+5
+1
+1
+b
+6
+2
+1
+c
+9
+a*a + b*b
+3
+hip
+7
+SQRT(c)
+4
+1
+24
+'La hipotenusa es: ',hip
+1

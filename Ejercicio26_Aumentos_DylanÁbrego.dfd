@@ -1,0 +1,71 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+6
+3
+2
+s1
+1
+0
+2
+s2
+1
+0
+2
+s3
+1
+0
+4
+1
+27
+'Ingrese el primer sueldo '
+5
+1
+2
+s1
+4
+1
+28
+'Ingrese el segundo sueldo '
+5
+1
+2
+s2
+4
+1
+27
+'Ingrese el tercer sueldo '
+5
+1
+2
+s3
+6
+3
+3
+au1
+20
+s1 + (s1 * 10 / 100)
+3
+au2
+20
+s2 + (s2 * 12 / 100)
+3
+au3
+20
+s3 + (s3 * 15 / 100)
+4
+1
+40
+'El sueldo del primer empleado es: ',au1
+4
+1
+41
+'El sueldo del segundo empleado es: ',au2
+4
+1
+40
+'El sueldo del tercer empleado es: ',au3
+1

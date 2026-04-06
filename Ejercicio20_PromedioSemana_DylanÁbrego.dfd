@@ -1,0 +1,55 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+6
+3
+5
+tiem1
+1
+0
+5
+tiem2
+1
+0
+5
+tiem3
+1
+0
+4
+1
+27
+'Ingrese el primer tiempo '
+5
+1
+5
+tiem1
+4
+1
+28
+'Ingrese el segundo tiempo '
+5
+1
+5
+tiem2
+4
+1
+27
+'Ingrese el tercer tiempo '
+5
+1
+5
+tiem3
+6
+1
+4
+prom
+23
+(tiem1+tiem2+tiem3) / 3
+4
+1
+30
+'El tiempo promedio es: ',prom
+1

@@ -1,0 +1,93 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+6
+3
+4
+b100
+1
+0
+3
+b50
+1
+0
+3
+b20
+1
+0
+6
+3
+3
+b10
+1
+0
+2
+b5
+1
+0
+2
+b1
+1
+0
+4
+1
+48
+'Ingrese cuantos billetes de 100 dólares posee '
+5
+1
+4
+b100
+4
+1
+47
+'Ingrese cuantos billetes de 50 dólares posee '
+5
+1
+3
+b50
+4
+1
+47
+'Ingrese cuantos billetes de 20 dólares posee '
+5
+1
+3
+b20
+4
+1
+47
+'Ingrese cuantos billetes de 10 dólares posee '
+5
+1
+3
+b10
+4
+1
+46
+'Ingrese cuantos billetes de 5 dólares posee '
+5
+1
+2
+b5
+4
+1
+44
+'Ingrese cuantos billetes de 1 dólar posee '
+5
+1
+2
+b1
+6
+1
+3
+tot
+49
+(b100*100)+(b50*50)+(b20*20)+(b10*10)+(b5*5)+(b1)
+4
+1
+26
+'Su dinero total es: ',tot
+1

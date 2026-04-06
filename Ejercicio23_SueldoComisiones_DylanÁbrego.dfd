@@ -1,0 +1,91 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+6
+3
+4
+ven1
+1
+0
+4
+ven2
+1
+0
+4
+ven3
+1
+0
+6
+1
+3
+sue
+1
+0
+4
+1
+27
+'Ingrese la primera venta '
+5
+1
+4
+ven1
+4
+1
+27
+'Ingrese la segunda venta '
+5
+1
+4
+ven2
+4
+1
+27
+'Ingrese la tercera venta '
+5
+1
+4
+ven3
+4
+1
+25
+'Ingrese su sueldo base '
+5
+1
+3
+sue
+6
+3
+4
+com1
+24
+ven1 + (ven1 * 10 / 100)
+4
+com2
+24
+ven2 + (ven2 * 10 / 100)
+4
+com3
+24
+ven3 + (ven3 * 10 / 100)
+6
+2
+3
+fin
+18
+sue+com1+com2+com3
+4
+comt
+14
+com1+com2+com3
+4
+1
+38
+'Su ganancia por comisiones es: ',comt
+4
+1
+28
+'Su ganancia total es: ',fin
+1
